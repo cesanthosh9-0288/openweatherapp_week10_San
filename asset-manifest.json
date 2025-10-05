@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.f1c91dd5.css",
-    "main.js": "/static/js/main.065b5b02.js",
-    "static/js/453.7eb013d8.chunk.js": "/static/js/453.7eb013d8.chunk.js",
-    "index.html": "/index.html",
-    "main.f1c91dd5.css.map": "/static/css/main.f1c91dd5.css.map",
-    "main.065b5b02.js.map": "/static/js/main.065b5b02.js.map",
-    "453.7eb013d8.chunk.js.map": "/static/js/453.7eb013d8.chunk.js.map"
+    "main.css": "/openweatherapp_week10_San/static/css/main.f1c91dd5.css",
+    "main.js": "/openweatherapp_week10_San/static/js/main.d1e5d411.js",
+    "static/js/453.7eb013d8.chunk.js": "/openweatherapp_week10_San/static/js/453.7eb013d8.chunk.js",
+    "index.html": "/openweatherapp_week10_San/index.html",
+    "main.f1c91dd5.css.map": "/openweatherapp_week10_San/static/css/main.f1c91dd5.css.map",
+    "main.d1e5d411.js.map": "/openweatherapp_week10_San/static/js/main.d1e5d411.js.map",
+    "453.7eb013d8.chunk.js.map": "/openweatherapp_week10_San/static/js/453.7eb013d8.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f1c91dd5.css",
-    "static/js/main.065b5b02.js"
+    "static/js/main.d1e5d411.js"
   ]
 }
